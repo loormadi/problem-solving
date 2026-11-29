@@ -227,5 +227,30 @@
 **Space Complexity:** O(1)  
 **Result:** Accepted.
 
+### 3. Design an Ordered Stream
 
+**Difficulty:** Easy  
+**Language:** Python 3
+
+**Problem:** https://leetcode.com/problems/design-an-ordered-stream/
+
+**Approach: Array + Pointer**
+- Created a list of size `n` initialized with empty strings to store incoming values.
+- Used `idKey - 1` to map the problem's 1-based IDs to Python's 0-based list indices.
+- Initialized a pointer `ptr` to 1 to track the next expected ID.
+- Used the `insert()` method to place each incoming value at its corresponding position.
+- Created an empty list `chunk` to collect consecutive available values.
+- Used a `while` loop to collect values starting from the current pointer until reaching an empty position or the end of the array.
+- Used `append()` to add each available value to `chunk`.
+- Incremented `ptr` after processing each value to maintain the correct order.
+- Returned `chunk` after the loop.
+
+**Time Complexity:**
+- Constructor: O(n).
+- Insert (worst case): O(n).
+- Amortized processing time per insertion: O(1).
+
+**Space Complexity:** O(n).
+
+**Result:** Accepted.
 
