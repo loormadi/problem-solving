@@ -277,3 +277,27 @@
 **Time Complexity:** O(n + m)  
 **Space Complexity:** O(1)  
 **Result:** Accepted.
+
+
+### 5. Reverse Linked List
+
+**Difficulty:** Easy  
+**Language:** Python 3
+
+**Problem:** https://leetcode.com/problems/reverse-linked-list/
+
+**Approach: Iterative (Three Pointers)**
+- Initialized `prev` to `None` and `curr` to `head`.
+- Used a `while` loop to traverse the linked list.
+- Used `nextNode` to temporarily store the reference to the next node.
+- Reversed the current node's connection using `curr.next = prev`.
+- Moved `prev` forward to the current node.
+- Moved `curr` forward using the saved `nextNode` reference.
+- Repeated the process until `curr` became `None`.
+- Returned `prev` as the new head of the reversed linked list.
+- Reversed the linked list in place without creating new nodes.
+
+**Time Complexity:** O(n)  
+**Space Complexity:** O(1) 
+**Result:** Accepted.
+
