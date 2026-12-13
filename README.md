@@ -254,3 +254,26 @@
 
 **Result:** Accepted.
 
+
+### 4. Merge Two Sorted Lists
+
+**Difficulty:** Easy  
+**Language:** Python 3
+
+**Problem:** https://leetcode.com/problems/merge-two-sorted-lists/
+
+**Approach: Two Pointers + Dummy Node**
+- Created a dummy node using `ListNode(0)` to simplify building the merged linked list.
+- Initialized a pointer `tail` to track the last selected node.
+- Used a `while` loop to iterate while both linked lists were non-empty.
+- Compared the current node values using `list1.val` and `list2.val`.
+- Connected the node with the smaller value to `tail.next`.
+- Advanced the corresponding list pointer to the next node.
+- Updated `tail` after connecting each node.
+- Attached the remaining nodes when one of the lists became empty.
+- Returned `dummy.next` as the head of the merged linked list.
+- Reused existing nodes instead of creating a new linked list from scratch.
+
+**Time Complexity:** O(n + m)  
+**Space Complexity:** O(1)  
+**Result:** Accepted.
